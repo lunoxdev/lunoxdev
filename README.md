@@ -24,7 +24,7 @@
   <br />
 
   <!-- Games -->
-  <h3>GAMES</h3>
+  <h3>CASINO GAMES</h3>
 
   <table>
     <tr>
@@ -71,6 +71,37 @@
         <strong>Mines</strong>
         <br />
         <a href="https://www.trebolbets.com/juegos/minas" target="_blank" rel="noopener noreferrer">Visit</a>
+      </td>
+    </tr>
+  </table>
+
+  <br />
+
+  <!-- Landing Pages -->
+  <h3>IGAMING LANDING PAGES</h3>
+
+  <table>
+    <tr>
+      <td align="center">
+        <img width="260" alt="Mi Casa De Apuestas" src="https://github.com/user-attachments/assets/caf4239c-4a8b-44f7-8e51-135200663a91" />
+        <br />
+        <strong>Mi Casa De Apuestas</strong>
+        <br />
+        <a href="https://micasadeapuesta.pe/" target="_blank" rel="noopener noreferrer">Visit</a>
+      </td>
+      <td align="center">
+        <img width="260" alt="Trébol Games" src="https://github.com/user-attachments/assets/d53119a4-0954-4bee-af0a-c3bea499c414" />
+        <br />
+        <strong>Trébol Games</strong>
+        <br />
+        <a href="https://trebolgames.com/" target="_blank" rel="noopener noreferrer">Visit</a>
+      </td>
+      <td align="center">
+        <img width="260" alt="Betcris Conversational Landing Pages" src="https://github.com/user-attachments/assets/88ead360-eda2-41ec-bb4d-7d78874ab817" />
+        <br />
+        <strong>Betcris Conversational Landing Pages</strong>
+        <br />
+        <a href="https://automatizaciones-betcris.netlify.app/" target="_blank" rel="noopener noreferrer">Visit</a>
       </td>
     </tr>
   </table>
